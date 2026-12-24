@@ -1,0 +1,11 @@
+MMCREvents.server(event => {
+    const api = event.getAPI()
+    const structure = event.createStructure('kubejs:electric_blast_furnance')
+        .pattern("XXX", "AAA", "AAA", "XXX")
+        .pattern("XXX", "A A", "A A", "XXX")
+        .pattern("XCX", "AAA", "AAA", "XXX")
+        .set('X', api.anyOf(api.block('gt_deco_materials:high_temperature_smelting_casing'), api.block('gt_deco_materials:load_bearing_structural_steel_casing'), api.anyOfItemPorts(),api.anyOfFluidPorts(), api.anyOfChemicalPorts(), api.parallelControllers(), api.factoryController(), api.anyOfEnergyPorts()))
+        .set('A', api.levelSlot("kubejs:coil_tier"))
+        .controller('C')
+        .build()
+})
