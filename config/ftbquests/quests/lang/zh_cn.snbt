@@ -212,6 +212,10 @@
 	quest.14F46CAB77B065E8.quest_desc: ["存储种类随升级而增加"]
 	quest.151C17B4CDC59D10.quest_desc: ["把赤锶和谑质锭在再处理机中获得"]
 	quest.151CE4F73108734D.quest_desc: ["前期使用极限反应堆是个不错的选择"]
+	quest.152605828134ECC8.quest_desc: [
+		"对着任务上方的时间水晶母岩长按B即可打开mcmod的教程"
+		"可以使用时间之瓶加速转化过程"
+	]
 	quest.153F6F7CCC2BF7A7.quest_desc: ["紧凑型不太稳定...."]
 	quest.157B65154C503B8B.quest_desc: [
 		"{@pagebreak}"
@@ -237,6 +241,7 @@
 	quest.1C57CA98316CE3BA.title: "猪咪冶炼炉兑换"
 	quest.1C7A1FB210373A84.quest_desc: ["如果AE缓存电不够了就多放点吧"]
 	quest.1CA00AFA789F99EA.quest_desc: ["顾名思义，镜像，用于堆量"]
+	quest.1CB5790E245D0AF8.title: "4级凝胶食物"
 	quest.1CDD4BE54AC3D63B.quest_desc: [
 		"模组名称：Explorer's Compass(探险者指南针)  "
 		"{\"text\":\"点击前往MC百科页面\",\"clickEvent\":{\"action\":\"open_url\",\"value\":\"https://www.mcmod.cn/class/4395.html\"},\"underlined\":true,\"color\":\"aqua\"}"
@@ -427,6 +432,11 @@
 	quest.2C0022F07D7EA605.title: "量产资源的起步"
 	quest.2C35A9A6AAEB19A7.quest_desc: ["收集闪电的必须品(omni的存储元件话也可以存储闪电"]
 	quest.2CD5E25D4CE76AED.quest_desc: ["自动化温度控制"]
+	quest.2D09AD2A195C173C.title: "2级凝胶食物"
+	quest.2D25387C7DBFC9EF.quest_desc: [
+		"默认支持1024x倍速"
+		"安装升级后支持32768x"
+	]
 	quest.2DB34ABA3894BB11.quest_desc: ["可用于催生所有母岩"]
 	quest.2E80AF740ED931FC.quest_desc: ["数据捕捉工具需要8个数据流"]
 	quest.2EB170D92CC206C9.quest_desc: ["可以单用，也可以搭建为多方块结构"]
@@ -457,10 +467,15 @@
 	]
 	quest.364AFD065377F548.quest_desc: ["小键盘6打开obs性能分析设置"]
 	quest.364AFD065377F548.title: "obs 性能分析"
+	quest.36B7BE06FAD5A062.quest_desc: [
+		"一切的开始"
+		"[ \"点击\", { \"text\": \"这里\", \"underlined\": true, \"clickEvent\": { \"action\": \"open_url\", \"value\": \"https://www.mcmod.cn/item/991302.html\" } }, \"查询凝胶蔓延的合成操作指南\" ]"
+	]
 	quest.36BC132BCA1C8494.title: "存储子系统通用方块"
 	quest.379A082FC0E279EA.quest_desc: ["可以查找具体结构"]
 	quest.382057C9A39B5AD1.quest_desc: ["记得带走无暇的赛特斯水晶母岩，不能直接挖！试试纸箱呢?"]
 	quest.382057C9A39B5AD1.quest_subtitle: "神秘的外星科技"
+	quest.389D0A517E6BD821.quest_desc: ["后续可以通过资源蜜蜂对时间流体/时间水晶进行量产"]
 	quest.38D1077F50AEEB87.quest_desc: [
 		"温室大棚效率比水培床块不少 "
 		""
@@ -624,6 +639,7 @@
 	quest.490E256C6A8182DB.quest_subtitle: "点开编辑模式复制"
 	quest.4950C0A38CCEEE9F.quest_desc: ["把蓝锥矿与赤锶在再处理机中获得"]
 	quest.49BDC6E16BBA3699.quest_desc: ["可把物品一个个无线发配到指定位置"]
+	quest.4A02A5424C116C9C.quest_desc: ["用于前期制作时间流体"]
 	quest.4A52E709528C8038.quest_desc: [
 		"流体稳定器会扫描配置范围内白并按催化剂槽内物物品匹配JDT的FluidDrop配方"
 		"如机器前方有水，而机器内部有多态催化剂，会消耗催化器转换水为多态流体"
@@ -684,6 +700,7 @@
 		"反应堆如果开机不工作可以拆掉控制棒重新放置"
 		"养蜜蜂只需要注重养虚素和狂质，还有玫磁，做蜜蜂蛋的步骤和做锭差不多，因为是套娃升级，所以记得多做几个青氰蜜蜂蛋"
 	]
+	quest.5604667A21390A0F.title: "3级凝胶食物"
 	quest.5633DD41C80C7D23.quest_desc: ["eco>超级装配矩阵>装配矩阵>自装配样板供应器>扩展分子装配>分子装配"]
 	quest.564D930BDDC87650.quest_desc: [
 		"备份模组名：simplebackups"
@@ -703,6 +720,7 @@
 		"你问我neko是谁?"
 	]
 	quest.580253DBE58C843E.title: "拯救小鱼干危机：猫娘的终极富裕之路"
+	quest.58234167034591DC.quest_desc: ["制作时间蜜蜂的必备材料"]
 	quest.58CB697D9051741E.quest_desc: [
 		"如果使用mek的东西，请设置上方输入输出，包括能量立方"
 		"NAME \"AE三大石英倍产\""
@@ -812,6 +830,7 @@
 		"数据能源的开始"
 		"去找数位化陨石吧"
 	]
+	quest.5ED58F2D3C29FB3E.title: "1级凝胶食物"
 	quest.5F2287138D391D75.quest_desc: ["极少的类型换取大量的容量"]
 	quest.5F472D2B6FEAF917.quest_desc: ["没有频道限制的控制器"]
 	quest.603186F01A98F831.quest_desc: ["大量存储&2&o&l用尽的核废料&r&r&r"]
@@ -841,8 +860,13 @@
 	quest.65414B83ACD0825A.quest_desc: ["可用来存储用尽的核废料等放射性物质的存储元件"]
 	quest.65FE75BD6936F630.quest_desc: ["可存储大量单种类的元件"]
 	quest.66895ACD7DA87629.quest_desc: ["把量子桥卡放在终端，放入量子缠绕奇点，把另一个奇点放在量子环中就可以无视距离和维度使用终端啦!"]
+	quest.66EEA7520E50712B.quest_desc: [
+		"做出创造飞行前还挺好用的工具……？"
+		"丢在熔岩上会自动充能"
+	]
 	quest.67505784809A9D08.title: "前中期"
 	quest.67A13A7755889C04.quest_desc: ["极少的类型换取大量的容量"]
+	quest.67DAF1319132F0B4.quest_desc: ["可以通过mek纸箱或者自带的替换器搬运母岩"]
 	quest.6837D378BD6ECA4C.quest_desc: ["可存储18种类型的流体"]
 	quest.695F1432ED9A7D26.quest_desc: ["最基础的反应堆，不过推荐做强化版的哦(强化版才有流体输入输出)"]
 	quest.695F1432ED9A7D26.title: "反应堆(基础)"
@@ -881,6 +905,7 @@
 		"放入过载接口中可实现只抽取过滤元件标志的物品"
 	]
 	quest.702C3A08BFAC1CA8.quest_desc: ["没有掉落物，自动处死范围内生物获取生命流体"]
+	quest.70E8AE888C0D0665.quest_desc: ["用它接上ae的样板供应器并且放入创造凝胶就能自动合成凝胶反应了"]
 	quest.7138435D12DA8874.quest_desc: [""]
 	quest.718B1B441E1C003B.quest_desc: ["需要安装存储矩阵才能使用"]
 	quest.722DF2A7827247FC.quest_desc: [
@@ -942,6 +967,8 @@
 	]
 	quest.7B7C4B8CBD04DF66.quest_desc: ["[\"闪存晶阵最少安装一个，单个计算子系统满配需要安装22个\",{\"text\":\"ECO - CE4 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l4\",\"count\":1},\"action\":\"show_item\"}},\"/\",{\"text\":\"ECO - CE6 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l6\",\"count\":1},\"action\":\"show_item\"}},\"/\",{\"text\":\"ECO - CE9 闪存晶阵\",\"color\":\"blue\",\"underlined\":true,\"hoverEvent\":{\"contents\":{\"id\":\"neoecoae:eco_computation_cell_l9\",\"count\":1},\"action\":\"show_item\"}},\"样板不包含闪存晶阵\"]"]
 	quest.7BF8EF5D93B2DA8F.title: "核聚变"
+	quest.7C410BECA0AB9440.quest_desc: ["扳手右键更改创造凝胶的状态"]
+	quest.7C410BECA0AB9440.title: "扳手"
 	quest.7C970D87090989E1.quest_desc: ["使用深度学习制造战利品是个不错的选择 用生物模型右键需要制造战利品的生物  在把生物模型放在模型模拟室升到最高等级 升级到最高等级后就可以把生物模型放在模拟室里面 再把预测矩阵放在模拟室里面 得到预测产物 把预测产物放到战利品制造机就可以产出需要的物品"]
 	quest.7C970D87090989E1.title: "深度学习"
 	quest.7DA3EAFEF3DDA12D.quest_desc: ["在拥有深度学习后 制作出下界之星就简单多了"]
@@ -969,6 +996,7 @@
 	task.1798F362F7B94CB9.title: "存档备份介绍"
 	task.187379CA572611F1.title: "真的不想搞?"
 	task.1D19C9878782F9D2.title: "朕已阅"
+	task.1D7DA2A2BE9A37D1.title: "支持的食物"
 	task.1E3878C2723D04B5.title: "黄绿色石墨烯"
 	task.1EFF0B01C51BA33F.title: "可替换方块"
 	task.23FFBC72D43AB9B0.title: "那我就不客气啦"
@@ -986,6 +1014,7 @@
 	task.3D1E01387C794CE3.title: "神秘农业:第三次工业革命"
 	task.3DEF9513228AECE2.title: "如何在任务书中搜索"
 	task.3ECC1D8D071C3C82.title: "反应堆控制器"
+	task.3F7B66942831D14E.title: "支持的食物"
 	task.3F86E9DE238518DE.title: "注意事项"
 	task.40B725B911D5C830.title: "注意事项"
 	task.40E0EE52B6A00A2B.title: "赛特斯石英增产"
@@ -994,6 +1023,7 @@
 	task.45B7BA54A2283741.title: "欢迎游玩新时代科技整合包！"
 	task.49010E1E9AAF4F20.title: "Tips"
 	task.49D0E789CEA62212.title: "tick、TPS与MSPT"
+	task.4BE6AF2ADD03FE05.title: "支持的食物"
 	task.51B6AD1F79ED52A5.title: "更多机器"
 	task.5712880220A1879E.title: "ECO - C9 可拓展计算子系统主机"
 	task.5CD0011B1CD98D8A.title: "RTS建造——前期M柱力！"
@@ -1009,5 +1039,7 @@
 	task.7319EF80FC459E7F.title: "雷霆元件"
 	task.735D913446C8B0A9.title: "ECO - C4 可拓展计算子系统主机"
 	task.75BB826134D2E495.title: "ECO - F9 可拓展合成子系统主机"
+	task.7A1780E97BF7DC18.title: "支持的扳手"
+	task.7C6C7358FF4EC11D.title: "支持的食物"
 	task.7E19924CCA30B2C1.title: "ECO - F4 可拓展合成子系统主机"
 }
